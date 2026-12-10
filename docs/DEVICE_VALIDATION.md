@@ -3,7 +3,7 @@
 ## 1. Host-Side Verification & Build Summary (Completed)
 - **Rust Toolchain:** `rustc 1.98.1`, `cargo 1.98.1`
 - **Android NDK Build:** Built via `scripts/build_android.sh` using NDK `27.3.13750724` (`aarch64-linux-android31-clang`) + `emerald/system/lib64/libbinder_ndk.so`.
-  - Output: `oplus-xiaomi-charger/dist/odm/bin/hw/vendor.oplus.hardware.charger-V12-service` (383 KB stripped ELF 64-bit PIE aarch64, SHA-256 `832d7cd482a5d6294d4788fea71e85c8c4358fd7b90b5b2ecb0976283dbf012b`)
+  - Output: `dist/odm/bin/hw/vendor.oplus.hardware.charger-V12-service` (383 KB stripped ELF 64-bit PIE aarch64, SHA-256 `832d7cd482a5d6294d4788fea71e85c8c4358fd7b90b5b2ecb0976283dbf012b`)
   - Includes `--dump` support on Android and test-only `OPLUS_CHARGER_NO_VINTF=1` flag (default off, keeping `@VintfStability` enforced in production builds).
   - `DT_NEEDED`: `libbinder_ndk.so`, `liblog.so`, `libdl.so`, `libc.so` (only `@LIBBINDER_NDK` / `@LIBBINDER_NDK30`)
 - **Host Unit & Integration Tests:** `cargo test --all-targets` (14/14 passed)
@@ -97,7 +97,7 @@ Executed directly on rooted stock `emerald` via Termux (`su -c`):
 
 2. **Full Service Validation (after staging into OPlus Port ROM `/odm` with VINTF manifest & init `.rc`):**
    ```sh
-   ./oplus-xiaomi-charger/scripts/validate_on_device.sh
+   ./scripts/validate_on_device.sh
    ```
    Checklist:
    - [ ] `service list` lists `vendor.oplus.hardware.charger.ICharger/default` (with `OPLUS_CHARGER_NO_VINTF` unset so `@VintfStability` is active)
