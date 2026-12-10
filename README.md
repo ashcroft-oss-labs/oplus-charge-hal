@@ -31,12 +31,32 @@ cargo run -- --dump   # optional diagnostic smoke test
    ```sh
    cargo check --target aarch64-linux-android --all-targets
    ```
-2. Build linked release binary using Android NDK r25+ / API 31+ and `emerald`'s `libbinder_ndk.so`:
+2. Build linked release binary using Android NDK r25+ / API 31+ (`build_android.sh` auto-detects NDK and generates a versioned `libbinder_ndk.so` LLNDK stub automatically unless `LIBBINDER_NDK` is explicitly provided):
    ```sh
-   export ANDROID_NDK_ROOT=/path/to/android-ndk
+   export ANDROID_NDK_ROOT=/path/to/android-ndk   # optional if auto-detected
    ./scripts/build_android.sh
    ```
-   Output is staged to `dist/odm/bin/hw/vendor.oplus.hardware.charger-V12-service`.
+   Output binary is staged to `dist/odm/bin/hw/vendor.oplus.hardware.charger-V12-service`.
+3. Pack the full ready-to-flash/stage ODM & SEPolicy zip archives:
+   ```sh
+   ./scripts/package_odm.sh
+   ```
+
+## GitHub Actions & Release Package
+Workflow [`.github/workflows/build.yml`](.github/workflows/build.yml) runs `cargo test --all-targets`, compiles the Android binary, and packs:
+- `oplus-charger-v12-odm.zip`:
+  ```text
+  odm/
+  ├── bin/hw/vendor.oplus.hardware.charger-V12-service
+  └── etc/
+      ├── init/vendor.oplus.hardware.charger-V12-service.rc
+      ├── permissions/vendor-oplus-hardware-charger.xml
+      └── vintf/manifest/manifest_oplus_charger_aidl.xml
+  ```
+- `oplus-charger-v12-sepolicy.zip` (`sepolicy/*`)
+- `SHA256SUMS.txt`
+
+To publish a GitHub Release automatically, either push a tag (`git tag prod-YYYYMMDD && git push --tags`) or run **Actions -> Build & Package OPlus Charger HAL V12 -> Run workflow** with `create_release` enabled.
 
 ## Runtime Environment Variables
 | Variable | Default | Purpose |
