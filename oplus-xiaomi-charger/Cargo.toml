@@ -1,0 +1,21 @@
+[package]
+name = "oplus-xiaomi-charger"
+version = "0.1.0"
+edition = "2021"
+description = "OPlus ICharger V12 AIDL compatibility bridge backed by Xiaomi emerald userspace sysfs"
+
+[lib]
+name = "oplus_xiaomi_charger"
+path = "src/lib.rs"
+
+[[bin]]
+name = "oplus-charger-v12-service"
+path = "src/main.rs"
+test = false
+
+[profile.release]
+opt-level = 2
+panic = "abort"
+lto = false
+codegen-units = 1
+strip = "symbols"

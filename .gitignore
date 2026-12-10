@@ -1,0 +1,15 @@
+# Rust build cache & compiled Android binaries
+**/target/
+**/dist/
+**/*.o
+**/*.a
+**/*.so
+
+# Local PRD (excluded from public repo)
+PRD.md
+
+# OS / editor artifacts
+.DS_Store
+*.swp
+*.swo
+*~

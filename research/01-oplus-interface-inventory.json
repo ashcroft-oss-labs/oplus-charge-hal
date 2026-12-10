@@ -1,0 +1,1740 @@
+{
+  "package": "vendor.oplus.hardware.charger",
+  "interface": "vendor.oplus.hardware.charger.ICharger",
+  "service_instance": "vendor.oplus.hardware.charger.ICharger/default",
+  "vintf_stability": true,
+  "version": 12,
+  "hash": "868f0bbef40e886a9d0f2c16520c828858cc2980",
+  "reserved_transactions": {
+    "getInterfaceVersion": {
+      "transaction_code": 16777215,
+      "hex": "0x00ffffff",
+      "returns": 12
+    },
+    "getInterfaceHash": {
+      "transaction_code": 16777214,
+      "hex": "0x00fffffe",
+      "returns": "868f0bbef40e886a9d0f2c16520c828858cc2980"
+    }
+  },
+  "other_versions": {
+    "V9": {
+      "method_count": 130,
+      "hash": "158dcbbfec4d4f60e5eef140694923c347514336"
+    },
+    "V11": {
+      "method_count": 130,
+      "hash": "046dfc7a9ca30bfca848ced6e9474f47437b0db7"
+    },
+    "HIDL_1_0": {
+      "method_count": 123,
+      "interface": "vendor.oplus.hardware.charger@1.0::ICharger",
+      "used": false
+    }
+  },
+  "parcelables": [
+    {
+      "name": "testKitFeatureTestResult",
+      "descriptor": "vendor.oplus.hardware.charger.testKitFeatureTestResult",
+      "fields": [
+        {
+          "name": "result_str",
+          "type": "String"
+        },
+        {
+          "name": "result_code",
+          "type": "int32"
+        }
+      ]
+    }
+  ],
+  "chg_func_flags": [
+    {
+      "flag": 0,
+      "get_handler": "getUiChgIconType",
+      "set_handler": null
+    },
+    {
+      "flag": 1,
+      "get_handler": "getUiPowerValue",
+      "set_handler": null
+    },
+    {
+      "flag": 2,
+      "get_handler": "getDevicePowerValue",
+      "set_handler": null
+    },
+    {
+      "flag": 3,
+      "get_handler": "getAdapterPowerValue",
+      "set_handler": null
+    },
+    {
+      "flag": 4,
+      "get_handler": "getCpaPowerValue",
+      "set_handler": null
+    },
+    {
+      "flag": 5,
+      "get_handler": null,
+      "set_handler": "setChgUpLimitValue"
+    },
+    {
+      "flag": 6,
+      "get_handler": "getIsSingleHyperSupport",
+      "set_handler": null
+    },
+    {
+      "flag": 8,
+      "get_handler": "getEcoDesignSupport",
+      "set_handler": null
+    },
+    {
+      "flag": 9,
+      "get_handler": "getPsyBattManuDate",
+      "set_handler": null
+    },
+    {
+      "flag": 10,
+      "get_handler": "getBattFirstUsageDate",
+      "set_handler": null
+    },
+    {
+      "flag": 11,
+      "get_handler": null,
+      "set_handler": "setBattFirstUsageDate"
+    },
+    {
+      "flag": 12,
+      "get_handler": null,
+      "set_handler": "clearBattDataAfter911"
+    },
+    {
+      "flag": 13,
+      "get_handler": null,
+      "set_handler": "setRechgSocEnableThreshold"
+    },
+    {
+      "flag": 14,
+      "get_handler": null,
+      "set_handler": "setChgUpLimitState"
+    },
+    {
+      "flag": 15,
+      "get_handler": "getBatteryStatusPmVph",
+      "set_handler": null
+    },
+    {
+      "flag": 16,
+      "get_handler": "getBatteryStatusPmVbat",
+      "set_handler": null
+    },
+    {
+      "flag": 17,
+      "get_handler": "getDeepDischgCountsValue",
+      "set_handler": null
+    },
+    {
+      "flag": 18,
+      "get_handler": "getAntiExpansionInfo",
+      "set_handler": null
+    },
+    {
+      "flag": 19,
+      "get_handler": null,
+      "set_handler": "setAntiExpansionInfo"
+    },
+    {
+      "flag": 20,
+      "get_handler": "getPsyUICycleCount",
+      "set_handler": null
+    },
+    {
+      "flag": 21,
+      "get_handler": "getBatteryType",
+      "set_handler": null
+    },
+    {
+      "flag": 22,
+      "get_handler": "getWirelessPencilQCali",
+      "set_handler": "setWirelessPencilQCali"
+    },
+    {
+      "flag": 23,
+      "get_handler": "getPsyBattGaugeType",
+      "set_handler": null
+    },
+    {
+      "flag": 24,
+      "get_handler": "getChgBypassStatus",
+      "set_handler": null
+    },
+    {
+      "flag": 25,
+      "get_handler": null,
+      "set_handler": "setChgBypass"
+    },
+    {
+      "flag": 26,
+      "get_handler": "getRxDisableStatus",
+      "set_handler": null
+    },
+    {
+      "flag": 27,
+      "get_handler": null,
+      "set_handler": "setRxDisable"
+    },
+    {
+      "flag": 28,
+      "get_handler": "getBatterySecIcTestStatus",
+      "set_handler": null
+    },
+    {
+      "flag": 29,
+      "get_handler": "getChargerInfo",
+      "set_handler": null
+    },
+    {
+      "flag": 30,
+      "get_handler": "getChargerInfoUpdate",
+      "set_handler": null
+    },
+    {
+      "flag": 31,
+      "get_handler": "checkFlagSupport",
+      "set_handler": null
+    },
+    {
+      "flag": 32,
+      "get_handler": null,
+      "set_handler": "setChgPath"
+    },
+    {
+      "flag": 33,
+      "get_handler": "getGaugeCarC",
+      "set_handler": null
+    },
+    {
+      "flag": 34,
+      "get_handler": null,
+      "set_handler": "setBtInfo"
+    },
+    {
+      "flag": 35,
+      "get_handler": "getBddLeakCurr",
+      "set_handler": null
+    },
+    {
+      "flag": 36,
+      "get_handler": null,
+      "set_handler": "setReverseChgInfo"
+    },
+    {
+      "flag": 37,
+      "get_handler": "getReverseChgInfo",
+      "set_handler": null
+    },
+    {
+      "flag": 38,
+      "get_handler": null,
+      "set_handler": "setWlspenInfo"
+    },
+    {
+      "flag": 39,
+      "get_handler": null,
+      "set_handler": "setWlspenDischgSoc"
+    },
+    {
+      "flag": 40,
+      "get_handler": "getVdmInfo",
+      "set_handler": null
+    },
+    {
+      "flag": 41,
+      "get_handler": null,
+      "set_handler": "setPencilTxChargeDisable"
+    },
+    {
+      "flag": 42,
+      "get_handler": null,
+      "set_handler": "setBsBlindCfg"
+    },
+    {
+      "flag": 43,
+      "get_handler": "getBsBlindCfg",
+      "set_handler": null
+    },
+    {
+      "flag": 44,
+      "get_handler": "getPowerbankStatus",
+      "set_handler": null
+    },
+    {
+      "flag": 45,
+      "get_handler": "getWlsPowerbankInfo",
+      "set_handler": null
+    },
+    {
+      "flag": 46,
+      "get_handler": "getWlsPowerbankStatus",
+      "set_handler": null
+    },
+    {
+      "flag": 47,
+      "get_handler": "getPowerbankInfoCFG",
+      "set_handler": null
+    },
+    {
+      "flag": 48,
+      "get_handler": null,
+      "set_handler": "setFanThermalCurve"
+    }
+  ],
+  "methods": [
+    {
+      "transaction_code": 1,
+      "name": "VolDividerIcWorkModeSet",
+      "cpp_signature": "VolDividerIcWorkModeSet(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 2,
+      "name": "chgExchangeMesgInit",
+      "cpp_signature": "chgExchangeMesgInit(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "OPlus proprietary",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 3,
+      "name": "chgExchangeSohMesgInit",
+      "cpp_signature": "chgExchangeSohMesgInit(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "OPlus proprietary",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 4,
+      "name": "getAcType",
+      "cpp_signature": "getAcType(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Adapter identification",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 5,
+      "name": "getBattAuthenticate",
+      "cpp_signature": "getBattAuthenticate(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 6,
+      "name": "getBattPPSChgIng",
+      "cpp_signature": "getBattPPSChgIng(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Fast charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 7,
+      "name": "getBattPPSChgPower",
+      "cpp_signature": "getBattPPSChgPower(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Fast charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 8,
+      "name": "getBattParamNoplug",
+      "cpp_signature": "getBattParamNoplug(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 9,
+      "name": "getBattShortIcOtpStatus",
+      "cpp_signature": "getBattShortIcOtpStatus(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 10,
+      "name": "getBattSubCurrent",
+      "cpp_signature": "getBattSubCurrent(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 11,
+      "name": "getBattVoocChgIng",
+      "cpp_signature": "getBattVoocChgIng(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Fast charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 12,
+      "name": "getBatteryVoltageNow",
+      "cpp_signature": "getBatteryVoltageNow(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 13,
+      "name": "getBccCsvData",
+      "cpp_signature": "getBccCsvData(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 14,
+      "name": "getBccExpStatus",
+      "cpp_signature": "getBccExpStatus(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 15,
+      "name": "getBmsHeatingRunningStatus",
+      "cpp_signature": "getBmsHeatingRunningStatus(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Thermal",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 16,
+      "name": "getBmsHeatingStatus",
+      "cpp_signature": "getBmsHeatingStatus(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Thermal",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 17,
+      "name": "getChargerControl",
+      "cpp_signature": "getChargerControl(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 18,
+      "name": "getChargerCoolDown",
+      "cpp_signature": "getChargerCoolDown(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Thermal",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 19,
+      "name": "getChargerCriticalLog",
+      "cpp_signature": "getChargerCriticalLog(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 20,
+      "name": "getChargerIdVolt",
+      "cpp_signature": "getChargerIdVolt(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Adapter identification",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 21,
+      "name": "getChargerLog",
+      "cpp_signature": "getChargerLog(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 22,
+      "name": "getCustomSelectChgMode",
+      "cpp_signature": "getCustomSelectChgMode(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 23,
+      "name": "getDevinfoFastchg",
+      "cpp_signature": "getDevinfoFastchg(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Adapter identification",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 24,
+      "name": "getFastCharge",
+      "cpp_signature": "getFastCharge(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Fast charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 25,
+      "name": "getParallelChgMosTestResult",
+      "cpp_signature": "getParallelChgMosTestResult(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 26,
+      "name": "getPsyAcOnline",
+      "cpp_signature": "getPsyAcOnline(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 27,
+      "name": "getPsyBatteryCC",
+      "cpp_signature": "getPsyBatteryCC(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 28,
+      "name": "getPsyBatteryCurrentNow",
+      "cpp_signature": "getPsyBatteryCurrentNow(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 29,
+      "name": "getPsyBatteryFcc",
+      "cpp_signature": "getPsyBatteryFcc(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 30,
+      "name": "getPsyBatteryHmac",
+      "cpp_signature": "getPsyBatteryHmac(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 31,
+      "name": "getPsyBatteryLevel",
+      "cpp_signature": "getPsyBatteryLevel(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 32,
+      "name": "getPsyBatteryNotify",
+      "cpp_signature": "getPsyBatteryNotify(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 33,
+      "name": "getPsyBatteryPchg",
+      "cpp_signature": "getPsyBatteryPchg(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 34,
+      "name": "getPsyBatteryPchgResetCount",
+      "cpp_signature": "getPsyBatteryPchgResetCount(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 35,
+      "name": "getPsyBatteryRm",
+      "cpp_signature": "getPsyBatteryRm(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 36,
+      "name": "getPsyBatteryShortFeature",
+      "cpp_signature": "getPsyBatteryShortFeature(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 37,
+      "name": "getPsyBatteryShortStatus",
+      "cpp_signature": "getPsyBatteryShortStatus(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 38,
+      "name": "getPsyBatteryStatus",
+      "cpp_signature": "getPsyBatteryStatus(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 39,
+      "name": "getPsyBatteryTemp",
+      "cpp_signature": "getPsyBatteryTemp(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 40,
+      "name": "getPsyChargeTech",
+      "cpp_signature": "getPsyChargeTech(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging technology",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 41,
+      "name": "getPsyFastChgType",
+      "cpp_signature": "getPsyFastChgType(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Fast charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 42,
+      "name": "getPsyInputCurrent",
+      "cpp_signature": "getPsyInputCurrent(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Current and voltage reporting",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 43,
+      "name": "getPsyOtgOnline",
+      "cpp_signature": "getPsyOtgOnline(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 44,
+      "name": "getPsyOtgSwitch",
+      "cpp_signature": "getPsyOtgSwitch(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 45,
+      "name": "getPsyPcPortOnline",
+      "cpp_signature": "getPsyPcPortOnline(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 46,
+      "name": "getPsyQGVbatDeviation",
+      "cpp_signature": "getPsyQGVbatDeviation(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Current and voltage reporting",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 47,
+      "name": "getPsyTypeOrientation",
+      "cpp_signature": "getPsyTypeOrientation(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 48,
+      "name": "getPsyUsbOnline",
+      "cpp_signature": "getPsyUsbOnline(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 49,
+      "name": "getPsyUsbStatus",
+      "cpp_signature": "getPsyUsbStatus(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 50,
+      "name": "getPsyWirelessRX",
+      "cpp_signature": "getPsyWirelessRX(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 51,
+      "name": "getPsyWirelessRxVersion",
+      "cpp_signature": "getPsyWirelessRxVersion(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 52,
+      "name": "getPsyWirelessTX",
+      "cpp_signature": "getPsyWirelessTX(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 53,
+      "name": "getPsyWirelessTxVersion",
+      "cpp_signature": "getPsyWirelessTxVersion(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 54,
+      "name": "getQgVbatDeviation",
+      "cpp_signature": "getQgVbatDeviation(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Current and voltage reporting",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 55,
+      "name": "getQuickModeGain",
+      "cpp_signature": "getQuickModeGain(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Fast charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 56,
+      "name": "getReserveSocDebug",
+      "cpp_signature": "getReserveSocDebug(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 57,
+      "name": "getSmartChgMode",
+      "cpp_signature": "getSmartChgMode(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "OPlus proprietary",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 58,
+      "name": "getUIsohValue",
+      "cpp_signature": "getUIsohValue(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 59,
+      "name": "getUisohDebugParameterInfo",
+      "cpp_signature": "getUisohDebugParameterInfo(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 60,
+      "name": "getUsbInputCurrentNow",
+      "cpp_signature": "getUsbInputCurrentNow(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Current and voltage reporting",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 61,
+      "name": "getUsbPrimalType",
+      "cpp_signature": "getUsbPrimalType(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Adapter identification",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 62,
+      "name": "getWiredOtgOnline",
+      "cpp_signature": "getWiredOtgOnline(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 63,
+      "name": "getWirelessAdapterPower",
+      "cpp_signature": "getWirelessAdapterPower(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 64,
+      "name": "getWirelessCapacity",
+      "cpp_signature": "getWirelessCapacity(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 65,
+      "name": "getWirelessChargePumpEn",
+      "cpp_signature": "getWirelessChargePumpEn(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 66,
+      "name": "getWirelessCurrentNow",
+      "cpp_signature": "getWirelessCurrentNow(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 67,
+      "name": "getWirelessDeviated",
+      "cpp_signature": "getWirelessDeviated(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 68,
+      "name": "getWirelessOnline",
+      "cpp_signature": "getWirelessOnline(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 69,
+      "name": "getWirelessPenPresent",
+      "cpp_signature": "getWirelessPenPresent(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 70,
+      "name": "getWirelessPtmcId",
+      "cpp_signature": "getWirelessPtmcId(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 71,
+      "name": "getWirelessRXEnable",
+      "cpp_signature": "getWirelessRXEnable(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 72,
+      "name": "getWirelessRealType",
+      "cpp_signature": "getWirelessRealType(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 73,
+      "name": "getWirelessTXEnable",
+      "cpp_signature": "getWirelessTXEnable(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 74,
+      "name": "getWirelessUserSleepMode",
+      "cpp_signature": "getWirelessUserSleepMode(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 75,
+      "name": "getWirelessVoltageNow",
+      "cpp_signature": "getWirelessVoltageNow(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 76,
+      "name": "healthd_update_ui_soc_decimal",
+      "cpp_signature": "healthd_update_ui_soc_decimal(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 77,
+      "name": "nightstandby",
+      "cpp_signature": "nightstandby(int, int*)",
+      "in_params": [
+        "int"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 78,
+      "name": "notifyScreenStatus",
+      "cpp_signature": "notifyScreenStatus(int, int*)",
+      "in_params": [
+        "int"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 79,
+      "name": "queryChargeInfo",
+      "cpp_signature": "queryChargeInfo(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Charging state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 80,
+      "name": "setChargeEMMode",
+      "cpp_signature": "setChargeEMMode(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 81,
+      "name": "setChargerControl",
+      "cpp_signature": "setChargerControl(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 82,
+      "name": "setChargerCoolDown",
+      "cpp_signature": "setChargerCoolDown(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Thermal",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 83,
+      "name": "setChargerCriticalLog",
+      "cpp_signature": "setChargerCriticalLog(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 84,
+      "name": "setChargerCycle",
+      "cpp_signature": "setChargerCycle(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 85,
+      "name": "setChargerFactoryModeTest",
+      "cpp_signature": "setChargerFactoryModeTest(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "OPlus proprietary",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 86,
+      "name": "setChargerLog",
+      "cpp_signature": "setChargerLog(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 87,
+      "name": "setChgStatusToBcc",
+      "cpp_signature": "setChgStatusToBcc(int, int*)",
+      "in_params": [
+        "int"
+      ],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 88,
+      "name": "setCustomSelectChgMode",
+      "cpp_signature": "setCustomSelectChgMode(int, bool, int*)",
+      "in_params": [
+        "int",
+        "bool"
+      ],
+      "out_param": "int",
+      "category": "Charging technology",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 89,
+      "name": "setFastchgFwUpdate",
+      "cpp_signature": "setFastchgFwUpdate(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Fast charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 90,
+      "name": "setPsyMmiChgEn",
+      "cpp_signature": "setPsyMmiChgEn(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 91,
+      "name": "setPsyOtgSwitch",
+      "cpp_signature": "setPsyOtgSwitch(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 92,
+      "name": "setReserveSocDebug",
+      "cpp_signature": "setReserveSocDebug(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 93,
+      "name": "setShipMode",
+      "cpp_signature": "setShipMode(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 94,
+      "name": "setSmartChgMode",
+      "cpp_signature": "setSmartChgMode(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "OPlus proprietary",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 95,
+      "name": "setSmartCoolDown",
+      "cpp_signature": "setSmartCoolDown(int, int, String const&, int*)",
+      "in_params": [
+        "int",
+        "int",
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Thermal",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 96,
+      "name": "setTbattPwrOff",
+      "cpp_signature": "setTbattPwrOff(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Thermal",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 97,
+      "name": "setUisohDebugInfo",
+      "cpp_signature": "setUisohDebugInfo(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 98,
+      "name": "setUsbPrimalType",
+      "cpp_signature": "setUsbPrimalType(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Adapter identification",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 99,
+      "name": "setWirelessChargePumpEn",
+      "cpp_signature": "setWirelessChargePumpEn(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 100,
+      "name": "setWirelessFtmMode",
+      "cpp_signature": "setWirelessFtmMode(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 101,
+      "name": "setWirelessIconDelay",
+      "cpp_signature": "setWirelessIconDelay(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 102,
+      "name": "setWirelessIdtAdcTest",
+      "cpp_signature": "setWirelessIdtAdcTest(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 103,
+      "name": "setWirelessPenSoc",
+      "cpp_signature": "setWirelessPenSoc(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 104,
+      "name": "setWirelessRXEnable",
+      "cpp_signature": "setWirelessRXEnable(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 105,
+      "name": "setWirelessTXEnable",
+      "cpp_signature": "setWirelessTXEnable(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 106,
+      "name": "setWirelessUserSleepMode",
+      "cpp_signature": "setWirelessUserSleepMode(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 107,
+      "name": "setWlsThirdPartitionInfo",
+      "cpp_signature": "setWlsThirdPartitionInfo(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 108,
+      "name": "testKitFeatureTest",
+      "cpp_signature": "testKitFeatureTest(int, testKitFeatureTestResult*)",
+      "in_params": [
+        "int"
+      ],
+      "out_param": "testKitFeatureTestResult",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 109,
+      "name": "testKitGetFeatureList",
+      "cpp_signature": "testKitGetFeatureList(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 110,
+      "name": "testKitGetFeatureName",
+      "cpp_signature": "testKitGetFeatureName(int, String*)",
+      "in_params": [
+        "int"
+      ],
+      "out_param": "String",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 111,
+      "name": "testKitGetFeatureNum",
+      "cpp_signature": "testKitGetFeatureNum(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 112,
+      "name": "updateUiSohToPartion",
+      "cpp_signature": "updateUiSohToPartion(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 113,
+      "name": "queryWlsPencilInfo",
+      "cpp_signature": "queryWlsPencilInfo(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Wireless charging",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 114,
+      "name": "getChgOlcConfig",
+      "cpp_signature": "getChgOlcConfig(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 115,
+      "name": "setChgOlcConfig",
+      "cpp_signature": "setChgOlcConfig(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 116,
+      "name": "setSuperEnduranceStatus",
+      "cpp_signature": "setSuperEnduranceStatus(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 117,
+      "name": "setSuperEnduranceCount",
+      "cpp_signature": "setSuperEnduranceCount(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 118,
+      "name": "setBobStatus",
+      "cpp_signature": "setBobStatus(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 119,
+      "name": "setPsySlowChgEn",
+      "cpp_signature": "setPsySlowChgEn(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 120,
+      "name": "getCpVbatDeviation",
+      "cpp_signature": "getCpVbatDeviation(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Current and voltage reporting",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 121,
+      "name": "setBatteryLogPush",
+      "cpp_signature": "setBatteryLogPush(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 122,
+      "name": "getChargingModeInGsmCall",
+      "cpp_signature": "getChargingModeInGsmCall(int*)",
+      "in_params": [],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 123,
+      "name": "setChargingModeInGsmCall",
+      "cpp_signature": "setChargingModeInGsmCall(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 124,
+      "name": "setChgRusConfig",
+      "cpp_signature": "setChgRusConfig(String const&, int*)",
+      "in_params": [
+        "String"
+      ],
+      "out_param": "int",
+      "category": "OPlus proprietary",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 125,
+      "name": "getPsyBatterySN",
+      "cpp_signature": "getPsyBatterySN(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Optional"
+    },
+    {
+      "transaction_code": 126,
+      "name": "getBattGaugeInfo",
+      "cpp_signature": "getBattGaugeInfo(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "Battery state",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unknown"
+    },
+    {
+      "transaction_code": 127,
+      "name": "setChgConfig",
+      "cpp_signature": "setChgConfig(ChgFuncFlag, String const&, int, int*)",
+      "in_params": [
+        "ChgFuncFlag",
+        "String",
+        "int"
+      ],
+      "out_param": "int",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 128,
+      "name": "getChgConfig",
+      "cpp_signature": "getChgConfig(ChgFuncFlag, String const&, int, String*)",
+      "in_params": [
+        "ChgFuncFlag",
+        "String",
+        "int"
+      ],
+      "out_param": "String",
+      "category": "Charging control",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Required"
+    },
+    {
+      "transaction_code": 129,
+      "name": "setUsbEyeDiagram",
+      "cpp_signature": "setUsbEyeDiagram(int, String const&, bool, int*)",
+      "in_params": [
+        "int",
+        "String",
+        "bool"
+      ],
+      "out_param": "int",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 130,
+      "name": "getUsbCurrentEyeDiagram",
+      "cpp_signature": "getUsbCurrentEyeDiagram(int, String*)",
+      "in_params": [
+        "int"
+      ],
+      "out_param": "String",
+      "category": "Diagnostics and TestKit",
+      "added_in_version": "<=V9",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 131,
+      "name": "queryRgcpHboostInfo",
+      "cpp_signature": "queryRgcpHboostInfo(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "OPlus proprietary",
+      "added_in_version": "V12",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 132,
+      "name": "setCV",
+      "cpp_signature": "setCV(int, int, String*)",
+      "in_params": [
+        "int",
+        "int"
+      ],
+      "out_param": "String",
+      "category": "Charging control",
+      "added_in_version": "V12",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 133,
+      "name": "getDeepSleepClustersSleepWake",
+      "cpp_signature": "getDeepSleepClustersSleepWake(String*)",
+      "in_params": [],
+      "out_param": "String",
+      "category": "OPlus proprietary",
+      "added_in_version": "V12",
+      "requirement_tier": "Unsupported"
+    },
+    {
+      "transaction_code": 134,
+      "name": "getPowerbankInfo",
+      "cpp_signature": "getPowerbankInfo(String const&, int, String*)",
+      "in_params": [
+        "String",
+        "int"
+      ],
+      "out_param": "String",
+      "category": "OPlus proprietary",
+      "added_in_version": "V12",
+      "requirement_tier": "Unsupported"
+    }
+  ]
+}
